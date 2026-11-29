@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "ss2205-bottomheavy",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/ss2205-bottomheavy",
-  "site_url": "https://papers.trureturing.org/ss2205-bottomheavy/",
   "doi": "10.5281/zenodo.24411306",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/ss2205-bottomheavy",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/ss2205-bottomheavy/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "ss2205-bottomheavy"
 }
